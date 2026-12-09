@@ -4,11 +4,11 @@
 
 ## 包含内容
 
-- `README.md`：完整个人主页，英文展示，包含五个公开项目、兴趣方向、统计与赞助说明。
+- `README.md`：英文个人主页，展示经过状态核对的精选项目、工作原则、写作入口、统计卡与支持方式。
 - `assets/profile-banner.jpg`：全球、科技、金融主题横幅。
 - `.github/workflows/update-profile-cards.yml`：每日生成统计卡和语言分布卡；统计卡会显示真实的第三方 Rank（可能是 A+，也可能是其他等级）。
 - `.github/workflows/generate-snake.yml`：生成浅色和深色贡献蛇 SVG，发布到 `output` 分支。
-- `.github/FUNDING.template.yml`：未啟用的贊助設定範本；確認收款資格與收款頁可用後才改名為 `FUNDING.yml`。
+- `.github/FUNDING.template.yml`：未启用的贊助設定範本；確認收款資格與收款頁可用後才改名為 `FUNDING.yml`。
 - `profile/.gitkeep`：确保用于保存统计卡的目录存在。
 
 ## 部署方法（推荐：本地覆盖现有仓库）
