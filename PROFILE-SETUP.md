@@ -1,6 +1,6 @@
 # Profile Setup — Final Account Actions
 
-The profile repository now contains the new visual assets, a redesigned English Profile README, and a custom static website in `site/`. The website is deployed as a **GitHub Pages project site** at:
+The profile repository now contains the new visual assets, a redesigned English Profile README, and a custom static website in `site/`. The website source is committed and ready for **GitHub Pages**. It will be live at this URL after Pages is enabled and the deployment workflow succeeds:
 
 `https://danvric.github.io/danvric/`
 
@@ -19,7 +19,7 @@ The site source is in `site/`; the deployment workflow is `.github/workflows/dep
 
 The final panda-and-penguin avatar is already stored in this repository:
 
-**[Download the avatar image](https://raw.githubusercontent.com/danvric/danvric/main/assets/profile-avatar.jpg)**
+**[Download the avatar image](https://raw.githubusercontent.com/danvric/danvric/main/assets/profile-avatar.png)**
 
 To apply it to the GitHub account:
 
