@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.jpg" alt="The panda incense mascot and Linux penguin in a burgundy and antique-gold observatory library" width="100%" />
+  <img src="assets/profile-banner.svg" alt="The panda incense mascot and Linux penguin in a burgundy and antique-gold observatory library" width="100%" />
 </p>
 
 <h1 align="center">DAN VRIC</h1>
