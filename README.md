@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://danvric.github.io/danvric/">
-    <img src="site/assets/hero-scene.svg" alt="Dan Vric's panda and Linux penguin in a warm, magical study" width="100%" />
+    <img src="site/assets/hero-scene.webp" alt="Dan Vric's panda and Linux penguin in a warm, magical study" width="100%" />
   </a>
 </p>
 
