@@ -1,8 +1,6 @@
 name: Update Profile Cards
 
 on:
-  schedule:
-    - cron: "17 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,7 +17,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=danvric&show_icons=true&hide_rank=false&rank_icon=github&include_all_commits=true&theme=transparent&title_color=2b91bb&text_color=607d8b&icon_color=2b91bb&border_color=c9d9e5&ring_color=2b91bb
+          options: username=danvric&show_icons=true&hide_rank=false&rank_icon=github&include_all_commits=true&theme=transparent&title_color=9a5b47&text_color=cbb99b&icon_color=b98b4d&border_color=62402f&ring_color=b98b4d
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -27,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=danvric&layout=compact&langs_count=6&theme=transparent&title_color=2b91bb&text_color=607d8b&border_color=c9d9e5
+          options: username=danvric&layout=compact&langs_count=6&theme=transparent&title_color=9a5b47&text_color=cbb99b&border_color=62402f
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
