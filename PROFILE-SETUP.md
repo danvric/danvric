@@ -1,41 +1,62 @@
-# Profile Setup — Manual Account Settings
+# Profile Setup — Final Account Actions
 
-The repository now contains the redesigned profile README and its vector banner. A few account-level settings are not editable through the connected GitHub repository interface and must be changed from GitHub's website.
+The profile repository now contains the new visual assets, a redesigned English Profile README, and a custom static website in `site/`. The website is deployed as a **GitHub Pages project site** at:
 
-## 1. Update the account avatar
+`https://danvric.github.io/danvric/`
 
-Use the supplied `profile-avatar.png` file. In GitHub, open **Settings → Public profile → Change avatar**, upload the PNG, and save. The avatar keeps the panda-incense mascot as the primary mark and the Linux penguin as its companion.
+## 1. Enable GitHub Pages
 
-The editable SVG source is stored at `assets/profile-avatar.svg`.
+This is the one required website setting:
 
-## 2. Set the public profile fields
+1. Open [danvric/danvric → Settings → Pages](https://github.com/danvric/danvric/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open the repository's **Actions** tab and run **Deploy Dan Vric Website** once if it has not started automatically.
+4. When the workflow succeeds, visit `https://danvric.github.io/danvric/`.
+
+The site source is in `site/`; the deployment workflow is `.github/workflows/deploy-pages.yml`. Future changes to `site/**` deploy automatically after Pages is enabled.
+
+## 2. Set the GitHub account avatar
+
+The final panda-and-penguin avatar is already stored in this repository:
+
+**[Download the avatar image](https://raw.githubusercontent.com/danvric/danvric/main/assets/profile-avatar.jpg)**
+
+To apply it to the GitHub account:
+
+1. Open [GitHub profile settings](https://github.com/settings/profile).
+2. Under **Public profile**, choose **Change avatar**.
+3. Upload the downloaded `profile-avatar.jpg` and save.
+
+The repository connection can commit image files, but it cannot change the account-level avatar itself. You do not need to send the image back here.
+
+## 3. Set the public profile fields
 
 Suggested values:
 
 - **Name:** `dan vric`
 - **Bio:** `Nuclear engineering · Scientific computing · Software systems`
-- **Website:** `https://danvero.mataroa.blog`
+- **Website:** `https://danvric.github.io/danvric/` (after Pages is live)
 
-Do not add an employer-style job title or unsupported credentials. Keep location and contact fields only if you want them public.
+Keep the profile factual and concise. Do not add an employer-style job title or credentials that the projects do not establish.
 
-## 3. Pin these repositories
+## 4. Pin the six repositories
 
-Suggested order for the six available profile pins:
+In **Customize your pins**, select and arrange these in order:
 
-1. `dragon-reactor-notes-cn` — reactor-physics research and computational evidence.
-2. `four-minds` — research-grounded Agent Skill and Python runtime.
-3. `manual-api-gateway` — OpenAI-compatible human-in-the-loop developer tool.
-4. `baymax` — humanoid engineering design and MuJoCo simulation.
-5. `mataroa-github-bridge-for-fork` — reusable Python and GitHub Actions tool.
-6. `NCWU-info-For-Surviving-Better` — community-maintained practical guide.
+1. `dragon-reactor-notes-cn`
+2. `four-minds`
+3. `manual-api-gateway`
+4. `baymax`
+5. `mataroa-github-bridge-for-fork`
+6. `NCWU-info-For-Surviving-Better`
 
-In the profile's **Customize your pins** section, select these repositories and arrange them in this order.
+This sequence leads with original research, then software and engineering work, followed by reusable automation and community documentation.
 
-## 4. Add repository descriptions and topics
+## 5. Add repository descriptions and topics
 
-Use the following metadata in each repository's **About** panel.
+Use each repository's **About** panel.
 
-| Repository | Suggested description | Topics |
+| Repository | Description | Topics |
 |---|---|---|
 | `dragon-reactor-notes-cn` | DRAGON5 learning notes and DONJON-based CANDU-6 refuelling optimisation research. | `nuclear-engineering`, `reactor-physics`, `candu`, `donjon`, `dragon5`, `scientific-computing` |
 | `four-minds` | A research-grounded Agent Skill and Python runtime for multi-perspective reasoning. | `agent-skill`, `ai-research`, `reasoning`, `python`, `llm-tools`, `research-methodology` |
@@ -47,12 +68,13 @@ Use the following metadata in each repository's **About** panel.
 | `MIT-6.0001` | Independent MIT OCW 6.0001 coursework and Python problem-set solutions. | `mit-opencourseware`, `python`, `computer-science`, `coursework` |
 | `smallprogram` | A learning archive of small utilities and algorithm experiments. | `python`, `utilities`, `algorithms`, `learning` |
 
-## 5. Verify GitHub Actions
+## 6. Verify deployment and profile appearance
 
-The contribution-snake workflow is retained. Open **Actions → Generate Contribution Snake → Run workflow** after checking **Settings → Actions → General → Workflow permissions** permits repository contents write access. Confirm that the `output` branch contains `github-snake.svg` and `github-snake-dark.svg`.
+After Pages is live:
 
-The third-party statistics-card workflow is now manual-only because the redesigned profile no longer displays those cards.
+- Check that the hero image and avatar load on desktop and mobile.
+- Confirm the profile README's **PERSONAL SITE** link opens the site.
+- Confirm the contribution snake still appears at the bottom of the README.
+- Adjust the six pinned repositories if your priorities change.
 
-## 6. Leave optional items unset for now
-
-No payment or sponsorship link has been added. Only configure GitHub Sponsors or another payment provider after you have confirmed your own eligibility and payout details.
+No sponsorship or payment buttons are configured.
