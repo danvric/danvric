@@ -8,6 +8,12 @@ on:
     branches:
       - main
 
+# Serialise publication to the output branch. Multiple rapid pushes previously
+# raced while force-updating the same branch reference.
+concurrency:
+  group: generate-contribution-snake
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
