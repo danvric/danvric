@@ -1,79 +1,68 @@
 <p align="center">
-  <img src="assets/profile-banner.jpg" alt="Global technology, connected systems and engineering" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Burgundy and antique-gold observatory with the panda incense mascot and Linux penguin" width="100%" />
 </p>
 
 <h1 align="center">DAN VRIC</h1>
 
 <p align="center">
-  <strong>NUCLEAR ENGINEERING · SCIENTIFIC COMPUTING · OPEN SYSTEMS</strong><br />
-  Undergraduate student building useful tools, studying technical systems, and documenting what can be verified.
+  <strong>NUCLEAR ENGINEERING · SCIENTIFIC COMPUTING · SOFTWARE SYSTEMS</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/danvric?tab=repositories">PROJECTS</a>
+  <a href="https://github.com/danvric?tab=repositories">Repositories</a>
   &nbsp;·&nbsp;
-  <a href="https://danvero.mataroa.blog">WRITING</a>
+  <a href="https://danvero.mataroa.blog">Writing</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/danvric">GITHUB</a>
+  <a href="https://www.linkedin.com/in/danvric">LinkedIn</a>
 </p>
 
 ---
 
-## Selected work
+I am a cross-disciplinary engineering student working across nuclear engineering, scientific computing, and software systems. I use this space to build practical tools, investigate technical problems, and document work with clear evidence and limitations.
 
-I work across reactor-physics research, evidence-grounded AI systems, and practical software. These are the projects that best represent that work.
+## Selected Work
 
-| Project | Focus | Status |
-|---|---|---|
-| [DRAGON5 / CANDU-6 Research](https://github.com/danvric/dragon-reactor-notes-cn) | Chinese DRAGON5 learning material and a DONJON-based study of long-cycle CANDU-6 refuelling optimisation. | **Computational gates 0–3 complete.** Evidence archiving, statistical review, and paper writing remain. |
-| [Four Minds](https://github.com/danvric/four-minds) | A research-grounded Agent Skill and optional Python runtime for comparing distinct reasoning approaches. | **Experimental.** Fang Yuan profile v1.0.0 is frozen; blind holdout and independent evaluation remain. Research profiles for the three real-world figures are still in progress. |
-| [Manual API Gateway](https://github.com/danvric/manual-api-gateway) | A local, human-in-the-loop OpenAI-compatible gateway for inspecting and manually answering requests from SDKs and Agent frameworks. | **Working prototype.** Integration examples and tests are included; not intended as a production inference service. |
-| [Mataroa × GitHub Bridge](https://github.com/danvric/mataroa-github-bridge-for-fork) | A standard-library Python tool and GitHub Actions template for backing up Mataroa posts, writing Markdown drafts, and publishing new posts. | **Reusable public template.** The live blog workflow and personal content stay in a separate private repository. |
-| [NCWU Info — For Surviving Better](https://github.com/danvric/NCWU-info-For-Surviving-Better) | A student-maintained, non-official campus guide covering facilities, daily life, services, costs, and practical processes. | **Community guide.** Campus details can change; verify time-sensitive information against current notices. |
+### Research & Engineering
 
-## Other builds and learning
+| Project | What it does |
+|---|---|
+| [DRAGON5 / CANDU-6 Research](https://github.com/danvric/dragon-reactor-notes-cn) | DRAGON5 learning material and a DONJON-based study of long-cycle CANDU-6 refuelling optimisation. Computational Gates 0–3 are complete; evidence archiving, statistical review, and paper writing remain. The detailed technical material is currently in Chinese. |
+| [Baymax Replica](https://github.com/danvric/baymax) | An engineering design study and MuJoCo simulation of a 15-DOF humanoid robot. The current work covers model validation and limited recovery tests; continuous walking and a physical prototype are not implemented. |
 
-- [NCWU Course Auditor](https://github.com/danvric/ncwu-course-auditor) — a local Streamlit app for searching exported university timetables and spotting schedule conflicts.
-- [Baymax Replica](https://github.com/danvric/baymax) — an engineering design study with a 15-DOF MuJoCo model and static checks. Dynamic balance and gait control are **not implemented**; no physical prototype exists.
-- [MIT 6.0001](https://github.com/danvric/MIT-6.0001) — independent coursework and problem-set solutions. PS0–PS2 are completed; later sets remain unfinished.
-- [Small Programs](https://github.com/danvric/smallprogram) — a collection of older utilities and algorithm experiments, maintained as a learning archive rather than a polished product.
+### Software & Systems
 
-## How I work
+| Project | What it does |
+|---|---|
+| [Four Minds](https://github.com/danvric/four-minds) | A research-grounded Agent Skill and optional Python runtime for comparing distinct reasoning approaches. Experimental; independent evaluation and further profiles remain open. |
+| [Manual API Gateway](https://github.com/danvric/manual-api-gateway) | A local, human-in-the-loop OpenAI-compatible gateway for inspecting and manually answering requests from SDKs and agent frameworks. A development/debugging tool, not a production inference service. |
+| [Mataroa × GitHub Bridge](https://github.com/danvric/mataroa-github-bridge-for-fork) | A standard-library Python tool and GitHub Actions template for backing up Mataroa posts, drafting in Markdown, and publishing new posts. Keep personal posts and API credentials in a private repository. |
 
-- **Start from the problem.** Define constraints before choosing tools or adding complexity.
-- **Prefer evidence to presentation.** Keep experiments, assumptions, limitations, and reproducible steps visible.
-- **Build for use.** Turn notes and repeated tasks into small tools that solve a real problem.
-- **Keep the status honest.** A prototype is a prototype; an experiment is not a validated result.
+### Community & Learning
 
-## Tools
+- [NCWU Info — For Surviving Better](https://github.com/danvric/NCWU-info-For-Surviving-Better) — a student-maintained, non-official campus guide; the detailed guide is Chinese-language.
+- [NCWU Course Auditor](https://github.com/danvric/ncwu-course-auditor) — a local Streamlit tool for searching exported university timetables and detecting schedule conflicts.
+- [MIT 6.0001](https://github.com/danvric/MIT-6.0001) — independent coursework and problem-set solutions; PS0–PS2 are complete.
+- [Small Programs](https://github.com/danvric/smallprogram) — a learning archive of small utilities and algorithm experiments.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,githubactions,linux&theme=light" alt="Python, Git, GitHub, GitHub Actions and Linux" />
-</p>
+## Working Principles
 
-## Activity
-
-<p>
-  <img src="profile/stats.svg" alt="GitHub activity statistics" height="190" />
-  <img src="profile/top-langs.svg" alt="Language distribution across public repositories" height="190" />
-</p>
-
-These cards summarize public GitHub activity. Their rank and language distribution are third-party estimates, not certifications or measures of professional proficiency.
+- **First principles:** define the problem and constraints before choosing tools.
+- **Evidence over appearance:** distinguish verified results, hypotheses, and unfinished work.
+- **Useful software:** prefer tools that solve concrete problems over unnecessary complexity.
+- **Clear boundaries:** document assumptions, limitations, and reproducible steps.
 
 ## Writing
 
-I also keep longer-form notes and essays outside GitHub:
+Longer notes and essays: **[danvero.mataroa.blog](https://danvero.mataroa.blog)**
 
-**[danvero.mataroa.blog](https://danvero.mataroa.blog)**
+## Open Source
 
-## Support
-
-The most useful ways to support the work are to star a repository, report an issue, correct outdated information, or contribute an example or pull request.
+Issues, corrections, reproducible examples, and thoughtful pull requests are welcome. For time-sensitive research or campus information, please check the source material and its update date.
 
 ---
 
 <p align="center">
-  <sub>Built in public. Documented with care. Improved one iteration at a time.</sub>
+  <sub>Build carefully. Verify honestly. Keep exploring.</sub>
 </p>
 
 <p align="center">
