@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">Dan Vric — Alchemical Engineering</title>
+<desc id="desc">A burgundy and antique-gold observatory library with a panda incense mascot and a Linux penguin.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100b0d"/><stop offset=".48" stop-color="#35151b"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9b5730" stop-opacity=".52"/><stop offset=".65" stop-color="#652b22" stop-opacity=".14"/><stop offset="1" stop-color="#1b0d11" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6df9b"/><stop offset=".45" stop-color="#b9853e"/><stop offset="1" stop-color="#6f421f"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4d9"/><stop offset="1" stop-color="#c9b99a"/></linearGradient>
+  <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6b202b"/><stop offset="1" stop-color="#1a0a12"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="15"/></filter>
+  <pattern id="stars" width="120" height="100" patternUnits="userSpaceOnUse"><circle cx="12" cy="21" r="1.2" fill="#e8cb8b" opacity=".5"/><circle cx="82" cy="61" r=".8" fill="#fff0ca" opacity=".45"/><path d="M48 12v9m-4.5-4.5h9" stroke="#d8ae6c" stroke-width=".7" opacity=".4"/></pattern>
+</defs>
+<rect width="1600" height="500" fill="url(#bg)"/>
+<rect width="1600" height="500" fill="url(#stars)"/>
+<ellipse cx="800" cy="260" rx="620" ry="310" fill="url(#glow)"/>
+<!-- observatory arches and towers -->
+<g fill="none" stroke="url(#gold)" opacity=".52">
+  <path d="M45 500V300Q45 80 250 22Q455 80 455 300V500" stroke-width="4"/>
+  <path d="M82 500V310Q82 128 250 76Q418 128 418 310V500" stroke-width="1.5"/>
+  <path d="M1145 500V300Q1145 80 1350 22Q1555 80 1555 300V500" stroke-width="4"/>
+  <path d="M1182 500V310Q1182 128 1350 76Q1518 128 1518 310V500" stroke-width="1.5"/>
+  <path d="M250 22V500M1350 22V500M45 330H455M1145 330H1555" stroke-width="1" opacity=".45"/>
+  <path d="M165 500V220L250 125L335 220V500M1265 500V220L1350 125L1435 220V500" stroke-width="1.5"/>
+</g>
+<g fill="#b17b4a" opacity=".24">
+  <path d="M170 500V240L250 160L330 240V500Z"/><path d="M1270 500V240L1350 160L1430 240V500Z"/>
+  <path d="M0 430L160 360V500H0ZM1440 500V360L1600 430V500Z"/>
+</g>
+<!-- celestial mechanism -->
+<g fill="none" stroke="url(#gold)" stroke-width="2" opacity=".75">
+  <circle cx="800" cy="245" r="210"/><circle cx="800" cy="245" r="177" stroke-width="1"/>
+  <ellipse cx="800" cy="245" rx="310" ry="100" transform="rotate(-24 800 245)"/>
+  <ellipse cx="800" cy="245" rx="310" ry="100" transform="rotate(24 800 245)"/>
+  <circle cx="800" cy="245" r="128" stroke-dasharray="4 9"/>
+  <path d="M800 10V475M565 245H1035M634 79L966 411M966 79L634 411" opacity=".55"/>
+  <path d="M800 18l12 22-12 22-12-22zM800 428l12 22-12 22-12-22zM572 245l22 12 22-12-22-12zM984 245l22 12 22-12-22-12z" fill="#c18b4e"/>
+</g>
+<g fill="#e9c77f"><circle cx="800" cy="35" r="4"/><circle cx="800" cy="455" r="4"/><circle cx="590" cy="245" r="3"/><circle cx="1010" cy="245" r="3"/><circle cx="650" cy="100" r="3"/><circle cx="950" cy="390" r="3"/></g>
+<!-- panda cloak and shoulders -->
+<path d="M485 500Q500 362 612 336Q680 310 745 339Q806 305 881 344Q1005 376 1045 500Z" fill="url(#cloak)" stroke="#a26a37" stroke-width="3"/>
+<path d="M560 500Q610 395 710 385L800 465L890 385Q986 408 1015 500Z" fill="#180d12" stroke="#734529" stroke-width="2"/>
+<path d="M700 360L800 468L900 360L865 500H735Z" fill="#45151d" stroke="#c08b49" stroke-width="2"/>
+<!-- panda ears and head -->
+<circle cx="650" cy="172" r="75" fill="#080709" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="825" cy="172" r="75" fill="#080709" stroke="url(#gold)" stroke-width="5"/>
+<ellipse cx="738" cy="240" rx="151" ry="137" fill="url(#ivory)" stroke="#a98050" stroke-width="5"/>
+<!-- eyes patches -->
+<ellipse cx="666" cy="245" rx="51" ry="65" transform="rotate(24 666 245)" fill="#120e11"/>
+<ellipse cx="809" cy="245" rx="51" ry="65" transform="rotate(-24 809 245)" fill="#120e11"/>
+<ellipse cx="668" cy="235" rx="12" ry="15" fill="#f6e7c9"/><ellipse cx="807" cy="235" rx="12" ry="15" fill="#f6e7c9"/>
+<!-- panda muzzle and incense -->
+<ellipse cx="738" cy="306" rx="66" ry="50" fill="#f9efd9" stroke="#b69a70" stroke-width="2"/>
+<path d="M704 299q10-12 25 0m30 0q10-12 25 0" fill="none" stroke="#21161a" stroke-width="5" stroke-linecap="round"/>
+<path d="M731 316l8 7 9-7" fill="none" stroke="#21161a" stroke-width="3" stroke-linecap="round"/>
+<g stroke="url(#gold)" stroke-width="12" stroke-linecap="round"><path d="M693 112V212"/><path d="M738 94V208"/><path d="M783 112V212"/></g>
+<g fill="#c0783d"><rect x="686" y="104" width="14" height="11" rx="2"/><rect x="731" y="86" width="14" height="11" rx="2"/><rect x="776" y="104" width="14" height="11" rx="2"/></g>
+<!-- panda signature moustache -->
+<path d="M738 328C700 302 676 329 684 350C699 367 722 353 738 341C754 353 777 367 792 350C800 329 776 302 738 328Z" fill="#171014"/>
+<path d="M738 338Q719 352 705 343M738 338Q757 352 771 343" fill="none" stroke="#f2e5c9" stroke-width="2"/>
+<!-- Tux penguin -->
+<ellipse cx="1067" cy="365" rx="105" ry="140" fill="#09090b" stroke="url(#gold)" stroke-width="4"/>
+<ellipse cx="1067" cy="394" rx="70" ry="96" fill="url(#ivory)"/>
+<ellipse cx="1038" cy="252" rx="27" ry="35" fill="#fff5df"/><ellipse cx="1094" cy="252" rx="27" ry="35" fill="#fff5df"/>
+<circle cx="1044" cy="258" r="10" fill="#110d10"/><circle cx="1088" cy="258" r="10" fill="#110d10"/>
+<path d="M1038 294Q1067 274 1096 294L1067 321Z" fill="#e0a82f" stroke="#8b5a22" stroke-width="2"/>
+<ellipse cx="1020" cy="493" rx="39" ry="14" fill="#d79c27"/><ellipse cx="1114" cy="493" rx="39" ry="14" fill="#d79c27"/>
+<!-- books and instrument silhouettes -->
+<g stroke="url(#gold)" stroke-width="2">
+  <path d="M55 438Q170 407 285 440L285 480Q170 450 55 482Z" fill="#201016"/>
+  <path d="M1315 435Q1420 406 1545 435L1545 478Q1420 450 1315 480Z" fill="#201016"/>
+  <circle cx="205" cy="370" r="40" fill="none"/><circle cx="205" cy="370" r="27" fill="none"/><path d="M205 326V414M161 370H249"/>
+  <circle cx="1390" cy="370" r="40" fill="none"/><circle cx="1390" cy="370" r="27" fill="none"/><path d="M1390 326V414M1346 370H1434"/>
+</g>
+<path d="M0 492H1600" stroke="#d2a15a" stroke-width="2" opacity=".7"/>
+</svg>
