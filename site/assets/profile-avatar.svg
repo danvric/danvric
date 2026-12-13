@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Dan Vric — panda incense and Linux penguin emblem</title>
+<desc id="desc">An ivory panda with three antique-gold incense marks and a dark moustache, accompanied by a small Linux penguin, framed by an engraved burgundy and brass alchemical roundel.</desc>
+<defs>
+  <radialGradient id="field" cx="48%" cy="35%" r="76%"><stop stop-color="#53232a"/><stop offset=".72" stop-color="#251018"/><stop offset="1" stop-color="#100a0d"/></radialGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3dfad"/><stop offset=".48" stop-color="#c18a49"/><stop offset="1" stop-color="#79502d"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#d8c7a7"/></linearGradient>
+  <clipPath id="disc"><circle cx="256" cy="256" r="234"/></clipPath>
+</defs>
+<circle cx="256" cy="256" r="250" fill="#0b080a"/>
+<circle cx="256" cy="256" r="242" fill="url(#field)" stroke="url(#brass)" stroke-width="6"/>
+<circle cx="256" cy="256" r="222" fill="none" stroke="#bd8b50" stroke-opacity=".72" stroke-width="1.6"/>
+<circle cx="256" cy="256" r="204" fill="none" stroke="#bd8b50" stroke-opacity=".4" stroke-width="1" stroke-dasharray="2 8"/>
+<g clip-path="url(#disc)" fill="none" stroke="url(#brass)" stroke-width="1.2" opacity=".64">
+  <path d="M256 24V488M24 256H488M92 92L420 420M420 92L92 420"/>
+  <circle cx="256" cy="256" r="176"/><circle cx="256" cy="256" r="152" stroke-dasharray="1 7"/>
+  <path d="M256 35l8 15-8 15-8-15zM256 447l8 15-8 15-8-15zM35 256l15-8 15 8-15 8zM447 256l15-8 15 8-15 8z" fill="#c18b4e"/>
+</g>
+<!-- Panda -->
+<path d="M92 420Q104 354 161 335Q256 300 351 335Q408 355 420 420Z" fill="#181014" stroke="url(#brass)" stroke-width="3"/>
+<circle cx="161" cy="161" r="62" fill="#09090b" stroke="url(#brass)" stroke-width="3"/>
+<circle cx="351" cy="161" r="62" fill="#09090b" stroke="url(#brass)" stroke-width="3"/>
+<ellipse cx="256" cy="242" rx="150" ry="139" fill="url(#ivory)" stroke="#ab8250" stroke-width="4"/>
+<ellipse cx="183" cy="238" rx="43" ry="58" transform="rotate(20 183 238)" fill="#141014"/>
+<ellipse cx="329" cy="238" rx="43" ry="58" transform="rotate(-20 329 238)" fill="#141014"/>
+<ellipse cx="184" cy="228" rx="10" ry="13" fill="#fff0d3"/>
+<ellipse cx="328" cy="228" rx="10" ry="13" fill="#fff0d3"/>
+<g stroke="url(#brass)" stroke-width="13" stroke-linecap="square"><path d="M211 92V195"/><path d="M256 73V195"/><path d="M301 92V195"/></g>
+<g fill="#a96738"><rect x="204" y="84" width="14" height="11"/><rect x="249" y="65" width="14" height="11"/><rect x="294" y="84" width="14" height="11"/></g>
+<ellipse cx="256" cy="307" rx="61" ry="44" fill="#f7ecd4"/>
+<path d="M235 297q12-11 23 0m15 0q12-11 23 0" fill="none" stroke="#201519" stroke-width="4" stroke-linecap="round"/>
+<path d="M256 310l-9 7 9 7 9-7Z" fill="#201519"/>
+<path d="M256 333C224 310 202 337 211 357C225 373 244 358 256 348C268 358 287 373 301 357C310 337 288 310 256 333Z" fill="#171014"/>
+<!-- Tux -->
+<ellipse cx="384" cy="390" rx="57" ry="81" fill="#08090b" stroke="url(#brass)" stroke-width="3"/>
+<ellipse cx="384" cy="411" rx="38" ry="52" fill="url(#ivory)"/>
+<ellipse cx="367" cy="347" rx="15" ry="19" fill="#fff4de"/>
+<ellipse cx="402" cy="347" rx="15" ry="19" fill="#fff4de"/>
+<circle cx="369" cy="350" r="6" fill="#111"/>
+<circle cx="400" cy="350" r="6" fill="#111"/>
+<path d="M365 370q19-16 38 0l-19 17Z" fill="#dda52b" stroke="#895c26" stroke-width="1.5"/>
+<path d="M353 477q-23 8-34 0m96 0q23 8 34 0" fill="none" stroke="#d89c2e" stroke-width="12" stroke-linecap="round"/>
+</svg>
