@@ -1,33 +1,22 @@
 # Profile Setup — Final Account Actions
 
-The profile repository now contains the new visual assets, a redesigned English Profile README, and a custom static website in `site/`. The website source is committed and ready for **GitHub Pages**. It will be live at this URL after Pages is enabled and the deployment workflow succeeds:
+The English Profile README, visual assets, and custom responsive website are committed. The GitHub Pages deployment and contribution-snake workflow have both completed successfully.
 
-`https://danvric.github.io/danvric/`
+## 1. Personal website
 
-## 1. Enable GitHub Pages
+The site is deployed at:
 
-This is the one required website setting:
+**https://danvric.github.io/danvric/**
 
-1. Open [danvric/danvric → Settings → Pages](https://github.com/danvric/danvric/settings/pages).
-2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-3. Open the repository's **Actions** tab and run **Deploy Dan Vric Website** once if it has not started automatically.
-4. When the workflow succeeds, visit `https://danvric.github.io/danvric/`.
+The deployment workflow is `.github/workflows/deploy-pages.yml`; site source is under `site/`. Changes under `site/**` automatically trigger redeployment. No additional Pages setup is currently required.
 
-The site source is in `site/`; the deployment workflow is `.github/workflows/deploy-pages.yml`. Future changes to `site/**` deploy automatically after Pages is enabled.
+## 2. Update the GitHub account avatar
 
-## 2. Set the GitHub account avatar
+The final high-quality **512 × 512 PNG** is supplied separately in the ChatGPT conversation as `profile-avatar.png`. Download that PNG from the conversation and upload it through [GitHub profile settings](https://github.com/settings/profile) → **Public profile** → **Change avatar**.
 
-The final panda-and-penguin avatar is already stored in this repository:
+Do not use the old `assets/profile-avatar.jpg` in this repository; it is a low-resolution legacy export. The vector master `assets/profile-avatar.svg` is retained for the website and future design work, but the PNG is the recommended file for the account avatar.
 
-**[Download the avatar image](https://raw.githubusercontent.com/danvric/danvric/main/assets/profile-avatar.png)**
-
-To apply it to the GitHub account:
-
-1. Open [GitHub profile settings](https://github.com/settings/profile).
-2. Under **Public profile**, choose **Change avatar**.
-3. Upload the downloaded `profile-avatar.jpg` and save.
-
-The repository connection can commit image files, but it cannot change the account-level avatar itself. You do not need to send the image back here.
+The repository connection cannot change the account-level avatar itself.
 
 ## 3. Set the public profile fields
 
@@ -35,7 +24,7 @@ Suggested values:
 
 - **Name:** `dan vric`
 - **Bio:** `Nuclear engineering · Scientific computing · Software systems`
-- **Website:** `https://danvric.github.io/danvric/` (after Pages is live)
+- **Website:** `https://danvric.github.io/danvric/`
 
 Keep the profile factual and concise. Do not add an employer-style job title or credentials that the projects do not establish.
 
@@ -68,13 +57,13 @@ Use each repository's **About** panel.
 | `MIT-6.0001` | Independent MIT OCW 6.0001 coursework and Python problem-set solutions. | `mit-opencourseware`, `python`, `computer-science`, `coursework` |
 | `smallprogram` | A learning archive of small utilities and algorithm experiments. | `python`, `utilities`, `algorithms`, `learning` |
 
-## 6. Verify deployment and profile appearance
+## 6. Final visual check
 
-After Pages is live:
+After uploading the account avatar and setting pins:
 
-- Check that the hero image and avatar load on desktop and mobile.
-- Confirm the profile README's **PERSONAL SITE** link opens the site.
-- Confirm the contribution snake still appears at the bottom of the README.
-- Adjust the six pinned repositories if your priorities change.
+- Check the GitHub profile on desktop and mobile.
+- Confirm the profile README's **PERSONAL SITE** link opens the deployed site.
+- Confirm the contribution snake appears at the bottom of the README.
+- Adjust pinned repositories if your project priorities change.
 
 No sponsorship or payment buttons are configured.
